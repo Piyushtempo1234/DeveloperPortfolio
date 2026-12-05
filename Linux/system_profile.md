@@ -3,7 +3,7 @@
 | Component | Specification |
 |-----------|---------------|
 | CPU Model | 12th Gen Intel(R) Core(TM) i5-12450HX |
-| CPU Cores | 12 |
+| CPU Cores | 8 cores (12 threads) |
 | Total RAM | 15Gi |
 | Available RAM | 11Gi |
 | Primary Storage | 476.9G (SSD) |
