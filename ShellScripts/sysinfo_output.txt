@@ -1,0 +1,23 @@
+==============================================
+ System Report
+ Name      : Piyush Bindal
+ Roll No   : 2601010083
+ Date      : Saturday, 05 December 2026 19:48:04
+==============================================
+
+--- CPU ---
+Model   : 12th Gen Intel(R) Core(TM) i5-12450HX
+Cores   : 8 (12 threads)
+
+--- Memory ---
+Total   : 15Gi
+Used    : 4.2Gi
+
+--- Top 3 Processes by CPU ---
+PID 1067     CPU  22.9%  /usr/lib/firefox/firefox
+PID 807      CPU   9.8%  Hyprland
+PID 1530     CPU   9.8%  /usr/lib/firefox/firefox
+
+==============================================
+ Report generated successfully.
+==============================================
