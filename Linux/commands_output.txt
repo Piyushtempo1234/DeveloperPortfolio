@@ -1,0 +1,172 @@
+=== ls -la ~ ===
+total 16712
+drwx------ 34 Piyush Piyush   4096 Dec  5 19:32 .
+drwxr-xr-x  3 root   root     4096 Aug 16 12:42 ..
+-rw-r--r--  1 Piyush Piyush  35199 Sep  1 13:18 $.jpg
+-rw-r--r--  1 Piyush Piyush 510421 Sep  1 13:19 01.png
+-rw-r--r--  1 Piyush Piyush  58039 Sep  1 13:18 02.jpg
+-rw-r--r--  1 Piyush Piyush 113945 Sep  1 13:18 03.jpg
+-rw-r--r--  1 Piyush Piyush  19918 Sep  1 13:18 04.jpg
+-rw-r--r--  1 Piyush Piyush  75968 Sep  1 13:18 06.jpg
+-rw-r--r--  1 Piyush Piyush  88042 Sep  1 13:18 07.jpg
+-rw-r--r--  1 Piyush Piyush  33668 Sep  1 13:18 08.jpg
+-rw-r--r--  1 Piyush Piyush  61142 Sep  1 13:18 0ac8a9a8cc1e899c875cc08ccf8f15ee.png
+-rw-r--r--  1 Piyush Piyush 446630 Sep  1 13:19 0db0e3acf7c1c4d0ec95f7600cacbcdd.png
+-rw-r--r--  1 Piyush Piyush 305707 Sep  1 13:18 0.png
+-rw-r--r--  1 Piyush Piyush  23641 Sep  1 13:18 10.jpg
+-rw-r--r--  1 Piyush Piyush 561937 Sep  1 13:18 1213_0.png
+-rw-r--r--  1 Piyush Piyush  86366 Sep  1 13:18 13.jpg
+-rw-r--r--  1 Piyush Piyush  75748 Sep  1 13:18 1b10bd4d514a405658b27097154221ce.png
+-rw-r--r--  1 Piyush Piyush 448428 Sep  1 13:19 1.png
+-rw-r--r--  1 Piyush Piyush  55412 Sep  1 13:18 2122c5656da3d86d77c08f7af48c0268.png
+-rw-r--r--  1 Piyush Piyush 247698 Sep  1 13:18 2a484599e2b4c54a913d395dec513439.png
+-rw-r--r--  1 Piyush Piyush 310414 Sep  1 13:19 2b2b992c8a26209a2ff86df277b98768.png
+-rw-r--r--  1 Piyush Piyush 206427 Sep  1 13:18 2.png
+-rw-r--r--  1 Piyush Piyush 310414 Sep  1 13:19 3f86a5c6587fbb3056ac80b488c05003.png
+-rw-r--r--  1 Piyush Piyush 310414 Sep  1 13:19 3fb5ebd206c943bb99e6f793e84c3f5f.png
+-rw-r--r--  1 Piyush Piyush 371196 Sep  1 13:19 3.png
+-rw-r--r--  1 Piyush Piyush 301467 Sep  1 13:19 42b2b1fd9cb4aa1a1cc643361a219b13.png
+-rw-r--r--  1 Piyush Piyush 561937 Sep  1 13:18 4696_5.png
+-rw-r--r--  1 Piyush Piyush 446630 Sep  1 13:19 487413cbb89d5d33c71483166c1c6705.png
+-rw-r--r--  1 Piyush Piyush 453669 Sep  1 13:19 4.png
+-rw-r--r--  1 Piyush Piyush 193303 Sep  1 13:19 57fc9ba3488ea5d4ddb48b07b93efd37.png
+-rw-r--r--  1 Piyush Piyush  67943 Sep  1 13:18 6.jpg
+-rw-r--r--  1 Piyush Piyush 308580 Sep  1 13:19 7208caa409ffb59fa1c425c446d49412.png
+-rw-r--r--  1 Piyush Piyush 118701 Sep  1 13:18 79ffee69dd1735be37223e82ee26a869.png
+-rw-r--r--  1 Piyush Piyush 561937 Sep  1 13:19 889_0.png
+drwxr-xr-x  2 Piyush Piyush   4096 Dec  5 19:28 API
+-rw-r--r--  1 Piyush Piyush  80553 Sep  1 13:18 b50a726468518cccc01ea41494534427.png
+-rw-r--r--  1 Piyush Piyush 414821 Sep  1 13:19 b636ba482809fc0657082d4f7d191c5f.png
+-rw-r--r--  1 Piyush Piyush 310414 Sep  1 13:19 b9074e0dace22b730246e4f2123cf74f.png
+-rw-------  1 Piyush Piyush  12100 Dec  5 19:32 .bash_history
+-rw-------  1 Piyush Piyush      0 Oct 20 04:02 .bash_history-00714.tmp
+-rw-r--r--  1 Piyush Piyush     21 Jun 10 10:02 .bash_logout
+-rw-r--r--  1 Piyush Piyush     57 Jun 10 10:02 .bash_profile
+-rw-r--r--  1 Piyush Piyush    172 Jun 10 10:02 .bashrc
+-rw-r--r--  1 Piyush Piyush  48573 Sep  1 13:18 bcbafb69b52516b1733a52b737d2d4b7.png
+-rw-r--r--  1 Piyush Piyush 446630 Sep  1 13:19 bd47758e3478c4f04c2a53ceebe4d1c0.png
+-rw-r--r--  1 Piyush Piyush  22979 Sep  1 13:18 c83ec872595cd772d26d0c571cebdd6d.png
+-rw-r--r--  1 Piyush Piyush 158067 Sep  1 13:18 c9ae1c2f9a6582540bdea0f213cda6ae.png
+drwx------ 17 Piyush Piyush   4096 Nov 29 21:56 .cache
+-rw-r--r--  1 Piyush Piyush  94979 Sep  1 13:18 CatppuccinLatte.png
+-rw-r--r--  1 Piyush Piyush  96596 Sep  1 13:18 CatppuccinMacchiato.png
+-rw-r--r--  1 Piyush Piyush  97906 Sep  1 13:18 CatppuccinMocha.png
+-rw-r--r--  1 Piyush Piyush 302053 Sep  1 13:19 ceb884bd837e84edee07ca0f11ad92c3.png
+-rw-r--r--  1 Piyush Piyush  73632 Sep  1 13:18 city.jpg
+drwxr-xr-x 32 Piyush Piyush   4096 Nov 29 23:07 .config
+drwxr-xr-x  3 Piyush Piyush   4096 Aug 30 18:35 .config-backups
+-rw-r--r--  1 Piyush Piyush  45236 Sep  1 13:18 cover.png
+drwxr-xr-x  2 Piyush Piyush   4096 Nov 19 17:06 cse103_backups
+drwxr-xr-x  4 Piyush Piyush   4096 Nov 19 17:26 cse103_lab
+drwxr-xr-x  3 Piyush Piyush   4096 Oct  5 16:07 cseLab
+-rw-r--r--  1 Piyush Piyush  46809 Sep  1 13:18 d17dd3b03884cd0229a5fa35d94d43c1.png
+-rw-r--r--  1 Piyush Piyush 308580 Sep  1 13:19 d8c03ec5d706b2ea76f6ccba8dc3291f.png
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Desktop
+drwxr-xr-x  3 Piyush Piyush   4096 Nov 29 23:14 developer-portfolio
+drwxr-xr-x  8 Piyush Piyush   4096 Dec  5 19:30 DeveloperPortfolio
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Documents
+drwxr-xr-x  6 Piyush Piyush   4096 Aug 30 18:32 dotfiles
+drwxr-xr-x  3 Piyush Piyush   4096 Nov 30 11:35 Downloads
+-rw-r--r--  1 Piyush Piyush  86788 Sep  1 13:18 Dracula.png
+-rw-r--r--  1 Piyush Piyush  76754 Sep  1 13:18 EverforestDarkHard.png
+-rw-r--r--  1 Piyush Piyush  87220 Sep  1 13:18 EverforestDarkMedium.png
+-rw-r--r--  1 Piyush Piyush  84168 Sep  1 13:18 EverforestDarkSoft.png
+-rw-r--r--  1 Piyush Piyush 359317 Sep  1 13:19 f338c84751cf3068268ad1b334183dc5.png
+-rw-r--r--  1 Piyush Piyush 302053 Sep  1 13:19 f6d44568c0a34c6361f38f232e4f3b16.png
+-rw-r--r--  1 Piyush Piyush 325604 Sep  1 13:19 f9314f750bc3fb206a96e00d9fb46053.png
+-rw-r--r--  1 Piyush Piyush 116958 Sep  1 13:18 ForestGreen.png
+-rw-r--r--  1 Piyush Piyush     80 Nov 19 17:25 .gitconfig
+-rw-r--r--  1 Piyush Piyush     34 Dec  5 19:28 .gitignore
+drwx------  5 Piyush Piyush   4096 Aug 30 18:34 .gnupg
+-rw-r--r--  1 Piyush Piyush 186876 Sep  1 13:18 GruvboxHard.png
+-rw-r--r--  1 Piyush Piyush  99424 Sep  1 13:18 Gruvbox.png
+-rw-r--r--  1 Piyush Piyush    586 Aug 16 14:34 .gtkrc-2.0
+-rw-r--r--  1 Piyush Piyush  45242 Sep  1 13:18 hibernate.png
+drwxr-xr-x  2 Piyush Piyush   4096 Sep 21 11:16 .html
+-rw-r--r--  1 Piyush Piyush   3851 Aug 30 07:20 hypr-debug.txt
+-rw-r--r--  1 Piyush Piyush   3852 Aug 20 19:26 hypr-log.txt
+-rw-r--r--  1 Piyush Piyush  65686 Sep  1 13:18 icon.png
+-rw-r--r--  1 Piyush Piyush  76505 Sep  1 13:18 .jpg
+-rw-r--r--  1 Piyush Piyush  61104 Sep  1 13:18 jpg.jpg
+-rw-r--r--  1 Piyush Piyush 131802 Sep  1 13:18 Kanagawa.png
+drwxr-xr-x  2 Piyush Piyush   4096 Dec  5 19:34 Linux
+drwxr-xr-x  4 Piyush Piyush   4096 Aug 16 14:17 .local
+-rw-r--r--  1 Piyush Piyush  18909 Sep  1 13:18 lock.png
+-rw-r--r--  1 Piyush Piyush 184513 Sep  1 13:18 logo.png
+-rw-r--r--  1 Piyush Piyush  16751 Sep  1 13:18 logout.png
+-rw-r--r--  1 Piyush Piyush  97277 Sep  1 13:18 mhm.jpg
+-rw-r--r--  1 Piyush Piyush 120556 Sep  1 13:18 mongo-gopher.png
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Music
+-rw-r--r--  1 Piyush Piyush  91238 Sep  1 13:18 new_improved.jpeg
+-rw-r--r--  1 Piyush Piyush 124875 Sep  1 13:18 Nord.png
+drwx------  3 Piyush Piyush   4096 Aug 16 14:22 .nv
+-rw-r--r--  1 Piyush Piyush    477 Aug 17 22:44 .nvidia-settings-rc
+-rw-r--r--  1 Piyush Piyush  36448 Sep  1 13:18 ojg_comet2.jpg
+-rw-r--r--  1 Piyush Piyush  36916 Sep  1 13:18 ojg_comet.jpg
+-rw-r--r--  1 Piyush Piyush 104308 Sep  1 13:18 OSIApproved.png
+-rw-r--r--  1 Piyush Piyush  95428 Sep  1 13:18 osi-certified-72x60.png
+-rw-r--r--  1 Piyush Piyush 291699 Sep  1 13:18 pfp.png
+drwxr-xr-x  3 Piyush Piyush   4096 Dec  5 19:37 Pictures
+drwx------  3 Piyush Piyush   4096 Nov 19 18:25 .pki
+drwxr-xr-x  2 Piyush Piyush   4096 Dec  5 19:28 Portfolio
+drwxr-xr-x  3 Piyush Piyush   4096 Nov 19 18:25 Postman
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Projects
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Public
+-rw-r--r--  1 Piyush Piyush  38482 Sep  1 13:18 reboot.png
+-rw-r--r--  1 Piyush Piyush  94338 Sep  1 13:18 Rigel.png
+-rw-r--r--  1 Piyush Piyush 342120 Sep  1 13:18 RosePineDawn.png
+-rw-r--r--  1 Piyush Piyush  88033 Sep  1 13:18 RosePineMoon.png
+-rw-r--r--  1 Piyush Piyush  91030 Sep  1 13:18 RosePine.png
+drwxr-xr-x  2 Piyush Piyush   4096 Dec  5 19:28 Screenshots
+drwxr-xr-x  2 Piyush Piyush   4096 Dec  5 19:28 ShellScripts
+-rw-r--r--  1 Piyush Piyush  39019 Sep  1 13:18 shutdown.png
+-rw-r--r--  1 Piyush Piyush 112002 Sep  1 13:18 Solarized.png
+-rw-r--r--  1 Piyush Piyush 128977 Sep  1 13:18 Spicetify.png
+-rw-r--r--  1 Piyush Piyush  94197 Sep  1 13:18 Spotify.png
+-rw-r--r--  1 Piyush Piyush  41167 Sep  1 13:18 suspend.png
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Templates
+-rw-r--r--  1 Piyush Piyush 137609 Sep  1 13:18 TokyoNight.png
+-rw-r--r--  1 Piyush Piyush 148715 Sep  1 13:18 TokyoNightStorm.png
+-rw-r--r--  1 Piyush Piyush  97433 Sep  1 13:18 tower.jpg
+drwxr-xr-x  2 Piyush Piyush   4096 Aug 17 16:11 Videos
+drwxr-xr-x  4 Piyush Piyush   4096 Aug 16 14:53 .vscode-oss
+drwxr-xr-x  3 Piyush Piyush   4096 Aug 16 14:53 .vscode-oss-shared
+-rw-r--r--  1 Piyush Piyush  98931 Sep  1 13:18 w0.jpg
+-rw-r--r--  1 Piyush Piyush  80348 Sep  1 13:18 w2.jpg
+-rw-r--r--  1 Piyush Piyush 671038 Sep  1 13:18 w4.png
+-rw-r--r--  1 Piyush Piyush  82319 Sep  1 13:18 wallhaven-2yo6q9.jpg
+-rw-r--r--  1 Piyush Piyush  54378 Sep  1 13:18 wallhaven-3z6ped.jpg
+-rw-r--r--  1 Piyush Piyush 216284 Sep  1 13:18 wallhaven-6l5olw.png
+-rw-r--r--  1 Piyush Piyush  52436 Sep  1 13:18 wallhaven-r7ovl1.jpg
+-rw-r--r--  1 Piyush Piyush  48685 Sep  1 13:18 wallhaven-x62wko.jpg
+-rw-r--r--  1 Piyush Piyush  39698 Sep  1 13:18 wallhaven-x83e2z.jpg
+-rw-r--r--  1 Piyush Piyush  37257 Sep  1 13:18 winctrl.png
+-rw-r--r--  1 Piyush Piyush 146628 Sep  1 13:18 withimg.png
+-rw-r--r--  1 Piyush Piyush  94197 Sep  1 13:18 withoutimg.png
+drwxr-xr-x  5 Piyush Piyush   4096 Aug 16 14:15 yay
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.0  20044 13996 ?        Ss   19:24   0:00 /usr/lib/systemd/systemd --switched-root --system --deserialize=52
+root           2  0.0  0.0      0     0 ?        S    19:24   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    19:24   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   19:24   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   19:24   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   19:24   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   19:24   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   19:24   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   19:24   0:00 [kworker/0:0H-kblockd]
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p7   47G   16G   29G  36% /
+devtmpfs        7.5G     0  7.5G   0% /dev
+tmpfs           7.7G  804K  7.7G   1% /dev/shm
+efivarfs        268K  245K   19K  93% /sys/firmware/efi/efivars
+tmpfs           3.1G  1.8M  3.1G   1% /run
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           7.7G  4.0K  7.7G   1% /tmp
+/dev/nvme0n1p6 1022M  262M  761M  26% /boot
+tmpfs           1.6G 1020K  1.6G   1% /run/user/1000
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.1Gi       9.4Gi       670Mi       2.3Gi        11Gi
+Swap:             0B          0B          0B
