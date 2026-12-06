@@ -22,3 +22,9 @@ This repository collects my work from the four labs of the semester: Linux comma
 
 - GitHub: [github.com/Piyushtempo1234](https://github.com/Piyushtempo1234)
 - LinkedIn: [linkedin.com/in/piyush-bindal-50938b422](https://www.linkedin.com/in/piyush-bindal-50938b422/)
+
+![GitHub profile](Screenshots/github_profile.png)
+
+![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+Live website: [piyushtempo1234.github.io/DeveloperPortfolio](https://piyushtempo1234.github.io/DeveloperPortfolio)
