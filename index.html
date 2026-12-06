@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piyush Bindal — Developer Portfolio</title>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root {
+  --bg: #f4f4f5; --surface: #ffffff; --text: #111113; --muted: #5f6064;
+  --border: #dcdce0; --chip: #ececef; --ink: #111113; --on-ink: #ffffff;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.07); --dot: #d4d4d8;
+  --term-bg: #18181b; --term-text: #e4e4e7; --term-dim: #8b8b93;
+  --glow: rgba(37, 99, 235, 0.55);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0c0d; --surface: #161618; --text: #f3f3f4; --muted: #a1a1a8;
+    --border: #2b2b2f; --chip: #232326; --ink: #f3f3f4; --on-ink: #0c0c0d;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.5); --dot: #26262a;
+    --term-bg: #0a0a0b; --term-text: #e4e4e7; --term-dim: #8b8b93;
+    --glow: rgba(59, 130, 246, 0.6);
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Segoe UI", Arial, sans-serif; color: var(--text); line-height: 1.7;
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--dot) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+  overflow-x: hidden;
+}
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+/* ---------- header ---------- */
+header.hero { padding: 72px 0 34px; text-align: center; }
+.kicker {
+  display: inline-block; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--muted); padding-bottom: 10px; border-bottom: 2px solid var(--ink);
+}
+h1.name { font-size: clamp(2.5rem, 7vw, 4.4rem); line-height: 1.1; margin: 22px 0 10px; font-weight: 800; letter-spacing: -0.02em; }
+.uni { font-size: 1.08rem; color: var(--muted); }
+.uni strong { color: var(--text); }
+.cta { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.btn {
+  display: inline-block; padding: 11px 26px; border-radius: 999px; font-weight: 600; text-decoration: none;
+  border: 2px solid var(--ink); transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn.primary { background: var(--ink); color: var(--on-ink); }
+.btn.ghost { background: transparent; color: var(--text); }
+.btn:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+
+/* ---------- nav ---------- */
+nav.pills {
+  position: sticky; top: 12px; z-index: 5; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center;
+  margin: 10px auto 8px; padding: 7px 9px; width: fit-content; max-width: 100%;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 999px; box-shadow: var(--shadow);
+}
+nav.pills a { text-decoration: none; color: var(--muted); font-size: 0.92rem; padding: 6px 15px; border-radius: 999px; transition: background 0.2s, color 0.2s; }
+nav.pills a:hover { background: var(--ink); color: var(--on-ink); }
+
+/* ---------- sections ---------- */
+section { margin: 52px 0; scroll-margin-top: 70px; }
+h2.title { display: flex; align-items: baseline; gap: 14px; font-size: 1.6rem; margin-bottom: 22px; }
+h2.title .num { font-size: 0.9rem; font-weight: 700; color: var(--muted); letter-spacing: 0.1em; }
+h2.title::after { content: ""; flex: 1; height: 1px; background: var(--border); align-self: center; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px 26px;
+  box-shadow: var(--shadow); position: relative;
+}
+
+/* about */
+.about { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: stretch; }
+.term { background: var(--term-bg); color: var(--term-text); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); font-family: Consolas, "Courier New", monospace; font-size: 0.9rem; }
+.term .bar { display: flex; gap: 7px; padding: 10px 14px; background: rgba(255, 255, 255, 0.07); }
+.term .bar i { width: 11px; height: 11px; border-radius: 50%; display: block; background: #52525b; }
+.term pre { padding: 16px 18px; white-space: pre-wrap; line-height: 1.8; }
+.term .p { color: var(--term-dim); }
+.term .o { font-weight: 700; color: #ffffff; }
+
+/* skills */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.skills h3 { font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 12px; color: var(--muted); }
+.skills h3::before { content: "\25C6"; margin-right: 8px; color: var(--ink); font-size: 0.7rem; vertical-align: 2px; }
+.chip {
+  display: inline-block; margin: 4px 6px 4px 0; padding: 5px 15px; border-radius: 999px; font-size: 0.86rem; font-weight: 600;
+  background: var(--chip); color: var(--text); border: 1px solid var(--border);
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.chip:hover { background: var(--ink); color: var(--on-ink); transform: translateY(-3px); }
+
+/* projects */
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+.project { transition: transform 0.25s ease, box-shadow 0.25s ease; display: flex; flex-direction: column; overflow: hidden; }
+.project:hover { transform: translateY(-6px); box-shadow: 0 20px 48px var(--glow); }
+.project::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 5px; background: var(--ink); }
+.project h3 { margin: 8px 0 8px; font-size: 1.2rem; }
+.project p { color: var(--muted); margin-bottom: 12px; }
+.tags { margin-bottom: 14px; }
+.tag { display: inline-block; font-size: 0.78rem; padding: 3px 11px; border-radius: 999px; margin: 3px 5px 3px 0; background: var(--chip); color: var(--text); font-weight: 600; border: 1px solid var(--border); }
+.project .go { margin-top: auto; font-weight: 700; color: var(--text); text-decoration: none; border-bottom: 2px solid var(--ink); align-self: flex-start; padding-bottom: 1px; }
+.project .go:hover { background: var(--ink); color: var(--on-ink); }
+.badge-new { position: absolute; right: 16px; top: 18px; font-size: 0.72rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--ink); color: var(--on-ink); }
+
+/* journey */
+.timeline { position: relative; padding-left: 32px; }
+.timeline::before { content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: var(--border); }
+.step { position: relative; margin-bottom: 18px; overflow: visible; }
+.step::before {
+  content: ""; position: absolute; left: -31px; top: 24px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--ink); border: 3px solid var(--bg);
+  box-shadow: 0 0 0 1px var(--ink);
+}
+.step.next::before { background: var(--bg); }
+.step h3 { font-size: 1.05rem; }
+.step .when { font-size: 0.78rem; color: var(--muted); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.step p { color: var(--muted); }
+.step a { color: var(--text); font-weight: 700; }
+
+/* contact */
+.contact { text-align: center; }
+.contact p.lead { color: var(--muted); margin-bottom: 18px; }
+.links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.link-card { text-decoration: none; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 22px; transition: transform 0.2s, background 0.2s, color 0.2s; text-align: left; }
+.link-card:hover { transform: translateY(-4px); background: var(--ink); color: var(--on-ink); }
+.link-card:hover small { color: var(--on-ink); opacity: 0.75; }
+.link-card small { display: block; color: var(--muted); font-weight: 600; }
+.link-card span { font-weight: 700; word-break: break-all; }
+
+footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 30px 0 44px; }
+
+/* reveal on scroll */
+html.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
+html.js .reveal.show { opacity: 1; transform: none; }
+
+@media (max-width: 720px) {
+  .about { grid-template-columns: 1fr; }
+  header.hero { padding-top: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+  html.js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Developer Portfolio</span>
+    <h1 class="name">Piyush Bindal</h1>
+    <p class="uni"><strong>B.Tech CSE Student</strong> &bull; K.R. Mangalam University, Gurugram &bull; Batch 2026&ndash;30</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="https://github.com/Piyushtempo1234">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/piyush-bindal-50938b422/">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<nav class="pills" aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#journey">Journey</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main class="wrap">
+
+  <section id="about" class="reveal">
+    <h2 class="title"><span class="num">01</span>About Me</h2>
+    <div class="about">
+      <div class="card">
+        <p>
+          I am a first-year B.Tech CSE student who uses Arch Linux every day and is learning Python,
+          shell scripting, and Git workflows. I am most interested in full-stack web development, and
+          I am designing BusBuddy, a college bus status app, as my first real project. My goal is to
+          earn a full-stack development internship and grow into a software developer role.
+        </p>
+      </div>
+      <div class="term" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="p">$</span> whoami
+piyush-bindal
+<span class="p">$</span> echo $INTEREST
+<span class="o">full-stack web development</span>
+<span class="p">$</span> echo $DAILY_DRIVER
+<span class="o">Arch Linux</span>
+<span class="p">$</span> ./goal.sh
+internship &rarr; developer role</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2 class="title"><span class="num">02</span>Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Languages</h3>
+        <span class="chip">Python (Beginner)</span><span class="chip">Bash / Shell Scripting</span><span class="chip">HTML &amp; CSS</span>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Linux Terminal</span><span class="chip">curl</span><span class="chip">jq</span><span class="chip">Postman</span>
+      </div>
+      <div class="card">
+        <h3>Concepts</h3>
+        <span class="chip">File Systems</span><span class="chip">Process Management</span><span class="chip">REST APIs</span><span class="chip">Markdown</span>
+      </div>
+      <div class="card">
+        <h3>Platforms</h3>
+        <span class="chip">HackerRank</span><span class="chip">LeetCode</span><span class="chip">freeCodeCamp</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2 class="title"><span class="num">03</span>Projects</h2>
+    <div class="projects">
+      <article class="card project">
+        <h3>DeveloperPortfolio</h3>
+        <p>
+          My beginner developer ecosystem portfolio: a Linux system profile, Bash scripts for system
+          reports and folder backups, GitHub and JSONPlaceholder API data with a written summary,
+          my resume, a learning roadmap, and this website.
+        </p>
+        <div class="tags"><span class="tag">Bash</span><span class="tag">Python</span><span class="tag">Git</span><span class="tag">curl &amp; jq</span><span class="tag">Linux</span><span class="tag">HTML &amp; CSS</span></div>
+        <a class="go" href="https://github.com/Piyushtempo1234/DeveloperPortfolio">View Repository on GitHub &rarr;</a>
+      </article>
+
+      <article class="card project">
+        <h3>CSE103 Lab &mdash; GitHub &amp; APIs</h3>
+        <p>
+          Lab repository covering Git workflows, Linux shell scripting, Markdown documentation,
+          and REST API interaction.
+        </p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Bash</span><span class="tag">Git</span><span class="tag">REST APIs</span></div>
+        <a class="go" href="https://github.com/Piyushtempo1234/cse103-lab-LAB3">View Repository on GitHub &rarr;</a>
+      </article>
+
+      <article class="card project">
+        <span class="badge-new">Up next</span>
+        <h3>BusBuddy</h3>
+        <p>
+          A college bus status app. The six mobile screens and the bus card are designed in Figma,
+          and the plan is to build it as a full-stack web app.
+        </p>
+        <div class="tags"><span class="tag">Figma design</span><span class="tag">Full-stack</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="journey" class="reveal">
+    <h2 class="title"><span class="num">04</span>My Journey</h2>
+    <div class="timeline">
+      <div class="card step">
+        <span class="when">November 2026</span>
+        <h3>HackerRank Python (Basic) certificate</h3>
+        <p>Passed the skill test and earned my first certificate. <a href="https://www.hackerrank.com/certificates/b96fd9bbe93e">Verify it</a>.</p>
+      </div>
+      <div class="card step">
+        <span class="when">December 2026</span>
+        <h3>DeveloperPortfolio capstone</h3>
+        <p>Brought together Linux, shell scripting, APIs, my resume and this website in one repository.</p>
+      </div>
+      <div class="card step next">
+        <span class="when">Next &mdash; Semester 2</span>
+        <h3>Data Structures, Databases and Web basics</h3>
+        <p>Then onwards to a full-stack specialisation, as planned in my learning roadmap.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2 class="title"><span class="num">05</span>Contact</h2>
+    <div class="card contact">
+      <p class="lead">Want to chat about code, projects or internships? Find me here:</p>
+      <div class="links">
+        <a class="link-card" href="https://github.com/Piyushtempo1234"><small>GitHub</small><span>github.com/Piyushtempo1234</span></a>
+        <a class="link-card" href="https://www.linkedin.com/in/piyush-bindal-50938b422/"><small>LinkedIn</small><span>linkedin.com/in/piyush-bindal-50938b422</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Built with HTML &amp; CSS &bull; Hosted on GitHub Pages &bull; Updated December 2026
+</footer>
+
+<script>
+(function () {
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    items.forEach(function (n) { io.observe(n); });
+  } else {
+    items.forEach(function (n) { n.classList.add("show"); });
+  }
+})();
+</script>
+</body>
+</html>
